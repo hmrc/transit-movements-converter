@@ -24,7 +24,6 @@ def customScalaxbSettingsFor(base: String): Seq[Def.Setting[?]] = Seq(
   scalaxbPackageName     := s"generated.$base"
 )
 
-
 def customScalaxbSettingsForV2_1: Seq[Def.Setting[?]] =
   inConfig(V2_1)(baseScalaxbSettings ++ inTask(scalaxb)(customScalaxbSettingsFor("v2_1"))) ++
     Seq(
@@ -46,9 +45,9 @@ lazy val microservice = Project(appName, file("."))
       "uk.gov.hmrc.transitmovementsconverter.models._"
     )
   )
-  .settings(customScalaxbSettingsForV2_1*)
-  .settings(customScalaxbSettingsForV3_0*)
-  .settings(CodeCoverageSettings.settings*)
+  .settings(customScalaxbSettingsForV2_1 *)
+  .settings(customScalaxbSettingsForV3_0 *)
+  .settings(CodeCoverageSettings.settings *)
   .settings(inThisBuild(buildSettings))
 
 lazy val it = project
