@@ -4,7 +4,7 @@ import sbt.*
 object AppDependencies {
 
   val catsVersion      = "2.13.0"
-  val bootstrapVersion = "10.9.0"
+  val bootstrapVersion = "10.10.0"
   val pekkoVersion     = "1.6.0"
 
   val compile = Seq(
